@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: lausanne300;
+  src: url(/fonts/Lausanne-300.woff2);
+}
+
+@font-face {
+  font-family: lausanne500;
+  src: url(/fonts/Lausanne-500.woff2);
+}
+
+.link {
+  position: relative;
+  overflow: hidden;
+}
+
+.link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d3fd50;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.5s ease;
+  z-index: 0;
+}
+
+.link.fill-top::before {
+  transform-origin: top;
+  transform: scaleY(1);
+}
+
+.link.fill-bottom::before {
+  transform-origin: bottom;
+  transform: scaleY(1);
+}
+
+.link.exit-top::before {
+  transform-origin: bottom;
+  transform: scaleY(0);
+}
+
+.link.exit-bottom::before {
+  transform-origin: top;
+  transform: scaleY(0);
+}
+
+.moveX {
+  animation-name: moveAnimation;
+  animation-duration: 12s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.moveLink {
+  opacity: 0;
+  transition: all 0.4s ease;
+  z-index: 1;
+}
+
+.link:hover .moveLink {
+  opacity: 1;
+}
+
+@keyframes moveAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
