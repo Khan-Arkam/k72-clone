@@ -256,7 +256,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W4.jpg"
+                  src="/W4.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[lausanne500] lg:text-[7vw] text-5xl lg:leading-[0.8] lg:pt-5 pt-2 uppercase">
@@ -264,7 +264,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W8.jpg"
+                  src="/W8.jpg"
                   alt=""
                 />
               </div>
@@ -274,7 +274,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W4.jpg"
+                  src="/W4.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[lausanne500] lg:text-[7vw] text-5xl lg:leading-[0.8] lg:pt-5 pt-2 uppercase">
@@ -282,7 +282,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W8.jpg"
+                  src="/W8.jpg"
                   alt=""
                 />
               </div>
@@ -299,7 +299,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W14.jpg"
+                  src="/W14.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[lausanne500] lg:text-[7vw] text-5xl lg:leading-[0.8] lg:pt-5 pt-2 uppercase">
@@ -307,7 +307,7 @@ const FullScreenNav = () => {
                 </h2>
                 <video
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./NavVid.mp4"
+                  src="/NavVid.mp4"
                   autoPlay
                   loop
                   muted
@@ -320,7 +320,7 @@ const FullScreenNav = () => {
                 </h2>
                 <img
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./W14.jpg"
+                  src="/W14.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[lausanne500] lg:text-[7vw] text-5xl lg:leading-[0.8] lg:pt-5 pt-2 uppercase">
@@ -328,7 +328,7 @@ const FullScreenNav = () => {
                 </h2>
                 <video
                   className="lg:h-24 h-13 rounded-full shrink-0 lg:w-70 w-35 object-cover"
-                  src="./NavVid.mp4"
+                  src="/NavVid.mp4"
                   autoPlay
                   loop
                   muted
