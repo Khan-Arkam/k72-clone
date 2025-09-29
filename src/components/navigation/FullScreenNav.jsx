@@ -143,13 +143,12 @@ const FullScreenNav = () => {
             </div>
           </div>
           <div
-            onClick={() => {
-              setNavOpen(false);
-            }}
-            className="lg:h-28 h-25 w-25 lg:w-28 relative cursor-pointer"
+            onClick={() => setNavOpen(false)}
+            className="lg:h-28 h-25 w-25 lg:w-28 relative cursor-pointer group"
           >
-            <div className="lg:h-40 h-34 w-0.5 absolute -rotate-45 origin-top transform bg-[#D3FD50]"></div>
-            <div className="lg:h-40 h-34 w-0.5 absolute rotate-45 right-0 origin-top transform bg-[#D3FD50]"></div>
+            <div className="lg:h-40 h-34 w-0.5 absolute -rotate-45 origin-top transform bg-white group-hover:bg-[#D3FD50] transition-colors duration-300"></div>
+
+            <div className="lg:h-40 h-34 w-0.5 absolute rotate-45 right-0 origin-top transform bg-white group-hover:bg-[#D3FD50] transition-colors duration-300"></div>
           </div>
         </div>
         <div className="py-26 lg:py-5 lg:mt-0 mt-4">
